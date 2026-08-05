@@ -1,5 +1,5 @@
 def oddeven(x):
     if x%2==0:
-        print("even")
+        print("even num")
     else:
-        print("odd")
+        print("odd num")
